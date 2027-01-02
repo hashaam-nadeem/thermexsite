@@ -491,8 +491,8 @@ export default function Home() {
               <div className="contact-address">
                 <span>Address</span>
                 <strong>
-                  THERMEX ENGINEERING LIMITED<br />
-                  Registered Office: UNIT 6 Bridgeway Business Park, Athlone Road, Longford, N39P8K8<br />
+                  
+                Bridgeway Business Park, Athlone Road, Longford, N39P8K8<br />
                   
                 </strong>
               </div>

@@ -483,19 +483,18 @@ export default function Home() {
                 Speak directly with an engineer about design, installation,
                 maintenance or repair.
               </p>
-              <a className="contact-link" href="mailto:contact@thermexengineering.ie">
+              <a className="contact-link" href="mailto:info@thermexengineering.ie">
                 <span>Email</span>
-                <strong>contact@thermexengineering.ie</strong>
-                <Arrow />
-              </a>
-              <a className="contact-link" href="tel:+353">
-                <span>Phone</span>
-                <strong>Number to be confirmed</strong>
+                <strong>info@thermexengineering.ie</strong>
                 <Arrow />
               </a>
               <div className="contact-address">
                 <span>Address</span>
-                <strong>Details to be confirmed</strong>
+                <strong>
+                  THERMEX ENGINEERING LIMITED<br />
+                  Registered Office: UNIT 6 Bridgeway Business Park, Athlone Road, Longford, N39P8K8<br />
+                  CRO Number: 830215 · Company Tax Number: 4864456FH
+                </strong>
               </div>
             </div>
           </div>

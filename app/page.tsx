@@ -493,7 +493,7 @@ export default function Home() {
                 <strong>
                   THERMEX ENGINEERING LIMITED<br />
                   Registered Office: UNIT 6 Bridgeway Business Park, Athlone Road, Longford, N39P8K8<br />
-                  CRO Number: 830215 · Company Tax Number: 4864456FH
+                  
                 </strong>
               </div>
             </div>
